@@ -1,0 +1,3 @@
+/home/hamza/project/build/CMakeFiles/BackgroundBlur.dir
+/home/hamza/project/build/CMakeFiles/edit_cache.dir
+/home/hamza/project/build/CMakeFiles/rebuild_cache.dir
