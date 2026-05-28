@@ -1,0 +1,788 @@
+2026-05-28 19:29:08 | INFO     | ============================================================
+2026-05-28 19:29:08 | INFO     |   LENS CRAFT v2.0  –  Session started
+2026-05-28 19:29:08 | INFO     | ============================================================
+2026-05-28 19:29:08 | INFO     | Launching application...
+2026-05-28 19:29:08 | DEBUG    | ⏱  START  │ App startup (init + mainloop enter)
+2026-05-28 19:29:08 | INFO     | Screen resolution: 1920x1080
+2026-05-28 19:29:08 | INFO     | Window size: 1440x810  at (240,135)
+2026-05-28 19:29:08 | INFO     | Taskbar icon set successfully
+2026-05-28 19:29:08 | INFO     | Font family chosen: 'Silkscreen'
+2026-05-28 19:29:08 | DEBUG    | Screen → splash
+2026-05-28 19:29:08 | INFO     | App initialised – showing splash screen
+2026-05-28 19:29:08 | INFO     | ⏱  DONE   │ App startup (init + mainloop enter)  →  0.5417s
+2026-05-28 19:29:17 | DEBUG    | Screen → about
+2026-05-28 19:29:33 | DEBUG    | Screen → splash
+2026-05-28 19:29:34 | DEBUG    | Screen → process
+2026-05-28 19:29:38 | INFO     | File selected: C:/Users/PC/Downloads/OS/V2/test.png
+2026-05-28 19:29:38 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-28 19:29:38 | INFO     | Image loaded: 1200x800, 1521.1 KB
+2026-05-28 19:29:38 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0336s
+2026-05-28 19:29:39 | DEBUG    | Mode changed to: gray
+2026-05-28 19:29:45 | INFO     | ============================================================
+2026-05-28 19:29:45 | INFO     |   LENS CRAFT v2.0  –  Session started
+2026-05-28 19:29:45 | INFO     | ============================================================
+2026-05-28 19:29:45 | INFO     | Launching application...
+2026-05-28 19:29:45 | DEBUG    | ⏱  START  │ App startup (init + mainloop enter)
+2026-05-28 19:29:45 | INFO     | Screen resolution: 1920x1080
+2026-05-28 19:29:45 | INFO     | Window size: 1440x810  at (240,135)
+2026-05-28 19:29:45 | INFO     | Taskbar icon set successfully
+2026-05-28 19:29:45 | INFO     | Font family chosen: 'Silkscreen'
+2026-05-28 19:29:45 | DEBUG    | Screen → splash
+2026-05-28 19:29:45 | INFO     | App initialised – showing splash screen
+2026-05-28 19:29:45 | INFO     | ⏱  DONE   │ App startup (init + mainloop enter)  →  0.3818s
+2026-05-28 19:29:48 | INFO     | Application closed.
+2026-05-28 19:30:22 | INFO     | ============================================================
+2026-05-28 19:30:22 | INFO     |   LENS CRAFT v2.0  –  Session started
+2026-05-28 19:30:22 | INFO     | ============================================================
+2026-05-28 19:30:22 | INFO     | Launching application...
+2026-05-28 19:30:22 | DEBUG    | ⏱  START  │ App startup (init + mainloop enter)
+2026-05-28 19:30:22 | INFO     | Screen resolution: 1920x1080
+2026-05-28 19:30:22 | INFO     | Window size: 1440x810  at (240,135)
+2026-05-28 19:30:22 | INFO     | Taskbar icon set successfully
+2026-05-28 19:30:22 | INFO     | Font family chosen: 'Silkscreen'
+2026-05-28 19:30:23 | DEBUG    | Screen → splash
+2026-05-28 19:30:23 | INFO     | App initialised – showing splash screen
+2026-05-28 19:30:23 | INFO     | ⏱  DONE   │ App startup (init + mainloop enter)  →  0.3686s
+2026-05-28 19:30:27 | DEBUG    | Screen → howto
+2026-05-28 19:30:29 | DEBUG    | Screen → splash
+2026-05-28 19:30:30 | DEBUG    | Screen → process
+2026-05-28 19:30:36 | INFO     | File selected: C:/Users/PC/Downloads/OS/V2/test.png
+2026-05-28 19:30:36 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-28 19:30:36 | INFO     | Image loaded: 1200x800, 1521.1 KB
+2026-05-28 19:30:36 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0339s
+2026-05-28 19:30:37 | DEBUG    | Mode changed to: gray
+2026-05-28 19:30:38 | DEBUG    | Screen → loading
+2026-05-28 19:30:38 | INFO     | ▶ Processing started: mode=gray
+2026-05-28 19:30:38 | INFO     | ─── Processing pipeline: mode=gray, size=1200x800 ───
+2026-05-28 19:30:38 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=gray)
+2026-05-28 19:30:38 | DEBUG    | ⏱  START  │ GrabCut foreground mask
+2026-05-28 19:30:52 | INFO     | ⏱  DONE   │ GrabCut foreground mask  →  13.7793s
+2026-05-28 19:30:52 | DEBUG    | ⏱  START  │ OpenCV box blur (21×21)
+2026-05-28 19:30:52 | INFO     | ⏱  DONE   │ OpenCV box blur (21×21)  →  0.0019s
+2026-05-28 19:30:52 | DEBUG    | ⏱  START  │ Multi-threaded blur compositing
+2026-05-28 19:30:52 | DEBUG    |    Using 20 threads for blur compositing
+2026-05-28 19:30:54 | INFO     | ⏱  DONE   │ Multi-threaded blur compositing  →  2.3597s
+2026-05-28 19:30:54 | DEBUG    | ⏱  START  │ Grayscale foreground compositing
+2026-05-28 19:30:54 | INFO     | ⏱  DONE   │ Grayscale foreground compositing  →  0.0137s
+2026-05-28 19:30:54 | INFO     | ⏱  DONE   │ TOTAL pipeline (mode=gray)  →  16.1555s
+2026-05-28 19:30:54 | INFO     | ─── Pipeline complete: 16.1555s total ───
+2026-05-28 19:30:54 | INFO     | ✔ Processing complete: wall-clock 16.1569s
+2026-05-28 19:30:55 | DEBUG    | Screen → result
+2026-05-28 19:30:55 | INFO     | Result screen displayed
+2026-05-28 19:31:28 | INFO     | User pressed RETRY – resetting
+2026-05-28 19:31:28 | DEBUG    | Screen → process
+2026-05-28 19:31:43 | DEBUG    | Screen → splash
+2026-05-28 19:31:52 | DEBUG    | Screen → howto
+2026-05-28 19:31:53 | DEBUG    | Screen → splash
+2026-05-28 19:31:54 | DEBUG    | Screen → about
+2026-05-28 19:31:57 | DEBUG    | Screen → splash
+2026-05-28 19:33:38 | DEBUG    | Screen → process
+2026-05-28 19:33:40 | INFO     | Application closed.
+2026-05-28 19:33:44 | INFO     | ============================================================
+2026-05-28 19:33:44 | INFO     |   LENS CRAFT v2.0  –  Session started
+2026-05-28 19:33:44 | INFO     | ============================================================
+2026-05-28 19:33:44 | INFO     | Launching application...
+2026-05-28 19:33:44 | DEBUG    | ⏱  START  │ App startup (init + mainloop enter)
+2026-05-28 19:33:44 | INFO     | Screen resolution: 1920x1080
+2026-05-28 19:33:44 | INFO     | Window size: 1440x810  at (240,135)
+2026-05-28 19:33:44 | INFO     | Taskbar icon set successfully
+2026-05-28 19:33:44 | INFO     | Font family chosen: 'Silkscreen'
+2026-05-28 19:33:44 | DEBUG    | Screen → splash
+2026-05-28 19:33:44 | INFO     | App initialised – showing splash screen
+2026-05-28 19:33:44 | INFO     | ⏱  DONE   │ App startup (init + mainloop enter)  →  0.3740s
+2026-05-28 19:33:45 | DEBUG    | Screen → process
+2026-05-28 19:33:46 | DEBUG    | Mode changed to: gray
+2026-05-28 19:33:47 | DEBUG    | Mode changed to: trans
+2026-05-28 19:33:50 | DEBUG    | Screen → splash
+2026-05-28 19:33:51 | DEBUG    | Screen → process
+2026-05-28 19:39:45 | INFO     | ============================================================
+2026-05-28 19:39:45 | INFO     |   LENS CRAFT v2.0  –  Session started
+2026-05-28 19:39:45 | INFO     | ============================================================
+2026-05-28 19:39:45 | INFO     | Launching application...
+2026-05-28 19:39:45 | DEBUG    | ⏱  START  │ App startup (init + mainloop enter)
+2026-05-28 19:39:45 | INFO     | Screen resolution: 1920x1080
+2026-05-28 19:39:45 | INFO     | Window size: 1440x810  at (240,135)
+2026-05-28 19:39:45 | INFO     | Taskbar icon set successfully
+2026-05-28 19:39:45 | INFO     | Font family chosen: 'Silkscreen'
+2026-05-28 19:39:45 | DEBUG    | Screen → splash
+2026-05-28 19:39:45 | INFO     | App initialised – showing splash screen
+2026-05-28 19:39:45 | INFO     | ⏱  DONE   │ App startup (init + mainloop enter)  →  0.3813s
+2026-05-28 19:39:50 | DEBUG    | Screen → howto
+2026-05-28 19:39:54 | DEBUG    | Screen → splash
+2026-05-28 19:39:55 | DEBUG    | Screen → about
+2026-05-28 19:39:58 | DEBUG    | Screen → splash
+2026-05-28 19:39:59 | DEBUG    | Screen → process
+2026-05-28 19:40:01 | DEBUG    | Screen → splash
+2026-05-28 19:40:22 | INFO     | ============================================================
+2026-05-28 19:40:22 | INFO     |   LENS CRAFT v2.0  –  Session started
+2026-05-28 19:40:22 | INFO     | ============================================================
+2026-05-28 19:40:22 | INFO     | Launching application...
+2026-05-28 19:40:22 | DEBUG    | ⏱  START  │ App startup (init + mainloop enter)
+2026-05-28 19:40:22 | INFO     | Screen resolution: 1920x1080
+2026-05-28 19:40:22 | INFO     | Window size: 1440x810  at (240,135)
+2026-05-28 19:40:22 | INFO     | Taskbar icon set successfully
+2026-05-28 19:40:22 | INFO     | Font family chosen: 'Silkscreen'
+2026-05-28 19:40:22 | DEBUG    | Screen → splash
+2026-05-28 19:40:22 | INFO     | App initialised – showing splash screen
+2026-05-28 19:40:22 | INFO     | ⏱  DONE   │ App startup (init + mainloop enter)  →  0.3617s
+2026-05-28 19:40:29 | DEBUG    | Screen → process
+2026-05-28 19:40:32 | INFO     | File selected: C:/Users/PC/Downloads/OS/V2/test.png
+2026-05-28 19:40:32 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-28 19:40:32 | INFO     | Image loaded: 1200x800, 1521.1 KB
+2026-05-28 19:40:32 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0339s
+2026-05-28 19:40:33 | DEBUG    | Mode changed to: gray
+2026-05-28 19:40:33 | DEBUG    | Mode changed to: trans
+2026-05-28 19:40:34 | DEBUG    | Screen → loading
+2026-05-28 19:40:34 | INFO     | ▶ Processing started: mode=trans
+2026-05-28 19:40:34 | INFO     | ─── Processing pipeline: mode=trans, size=1200x800 ───
+2026-05-28 19:40:34 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=trans)
+2026-05-28 19:40:34 | DEBUG    | ⏱  START  │ GrabCut foreground mask
+2026-05-28 19:40:47 | INFO     | ⏱  DONE   │ GrabCut foreground mask  →  13.0265s
+2026-05-28 19:40:47 | DEBUG    | ⏱  START  │ Background removal (alpha channel)
+2026-05-28 19:40:47 | INFO     | ⏱  DONE   │ Background removal (alpha channel)  →  0.0014s
+2026-05-28 19:40:47 | INFO     | ⏱  DONE   │ TOTAL pipeline (mode=trans)  →  13.0283s
+2026-05-28 19:40:47 | INFO     | ─── Pipeline complete: 13.0283s total ───
+2026-05-28 19:40:47 | INFO     | ✔ Processing complete: wall-clock 13.0295s
+2026-05-28 19:40:47 | DEBUG    | Screen → result
+2026-05-28 19:40:48 | INFO     | Result images rendered: canvas=615x480
+2026-05-28 19:40:54 | INFO     | User pressed RETRY – resetting
+2026-05-28 19:40:54 | DEBUG    | Screen → process
+2026-05-28 19:41:00 | INFO     | File selected: C:/Users/PC/Downloads/PXL_20260430_134708343.PORTRAIT.jpg.jpeg
+2026-05-28 19:41:00 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-28 19:41:01 | INFO     | Image loaded: 3072x4080, 4418.7 KB
+2026-05-28 19:41:01 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0849s
+2026-05-28 19:41:02 | DEBUG    | Screen → loading
+2026-05-28 19:41:02 | INFO     | ▶ Processing started: mode=trans
+2026-05-28 19:41:02 | INFO     | ─── Processing pipeline: mode=trans, size=3072x4080 ───
+2026-05-28 19:41:02 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=trans)
+2026-05-28 19:41:02 | DEBUG    | ⏱  START  │ GrabCut foreground mask
+2026-05-28 19:42:25 | INFO     | Application closed.
+2026-05-28 19:42:27 | INFO     | ============================================================
+2026-05-28 19:42:27 | INFO     |   LENS CRAFT v2.0  –  Session started
+2026-05-28 19:42:27 | INFO     | ============================================================
+2026-05-28 19:42:27 | INFO     | Launching application...
+2026-05-28 19:42:27 | DEBUG    | ⏱  START  │ App startup (init + mainloop enter)
+2026-05-28 19:42:27 | INFO     | Screen resolution: 1920x1080
+2026-05-28 19:42:27 | INFO     | Window size: 1440x810  at (240,135)
+2026-05-28 19:42:27 | INFO     | Taskbar icon set successfully
+2026-05-28 19:42:27 | INFO     | Font family chosen: 'Silkscreen'
+2026-05-28 19:42:27 | DEBUG    | Screen → splash
+2026-05-28 19:42:27 | INFO     | App initialised – showing splash screen
+2026-05-28 19:42:27 | INFO     | ⏱  DONE   │ App startup (init + mainloop enter)  →  0.3531s
+2026-05-28 19:42:30 | DEBUG    | Screen → process
+2026-05-28 19:42:39 | INFO     | File selected: C:/Users/PC/Downloads/3l8snw.jpg
+2026-05-28 19:42:39 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-28 19:42:39 | INFO     | Image loaded: 544x459, 35.0 KB
+2026-05-28 19:42:39 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0146s
+2026-05-28 19:42:40 | DEBUG    | Mode changed to: trans
+2026-05-28 19:42:41 | DEBUG    | Screen → loading
+2026-05-28 19:42:41 | INFO     | ▶ Processing started: mode=trans
+2026-05-28 19:42:41 | INFO     | ─── Processing pipeline: mode=trans, size=544x459 ───
+2026-05-28 19:42:41 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=trans)
+2026-05-28 19:42:41 | DEBUG    | ⏱  START  │ GrabCut foreground mask
+2026-05-28 19:42:41 | INFO     | ⏱  DONE   │ GrabCut foreground mask  →  0.4635s
+2026-05-28 19:42:41 | DEBUG    | ⏱  START  │ Background removal (alpha channel)
+2026-05-28 19:42:41 | INFO     | ⏱  DONE   │ Background removal (alpha channel)  →  0.0003s
+2026-05-28 19:42:41 | INFO     | ⏱  DONE   │ TOTAL pipeline (mode=trans)  →  0.4641s
+2026-05-28 19:42:41 | INFO     | ─── Pipeline complete: 0.4641s total ───
+2026-05-28 19:42:41 | INFO     | ✔ Processing complete: wall-clock 0.4647s
+2026-05-28 19:42:42 | DEBUG    | Screen → result
+2026-05-28 19:42:42 | INFO     | Result images rendered: canvas=615x480
+2026-05-28 19:42:56 | INFO     | User pressed RETRY – resetting
+2026-05-28 19:42:56 | DEBUG    | Screen → process
+2026-05-28 19:43:04 | INFO     | File selected: C:/Users/PC/Downloads/Gemini_Generated_Image_cwxy7acwxy7acwxy.png
+2026-05-28 19:43:04 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-28 19:43:04 | INFO     | Image loaded: 2816x1536, 5099.5 KB
+2026-05-28 19:43:04 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.1016s
+2026-05-28 19:43:05 | DEBUG    | Screen → loading
+2026-05-28 19:43:05 | INFO     | ▶ Processing started: mode=trans
+2026-05-28 19:43:05 | INFO     | ─── Processing pipeline: mode=trans, size=2816x1536 ───
+2026-05-28 19:43:05 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=trans)
+2026-05-28 19:43:05 | DEBUG    | ⏱  START  │ GrabCut foreground mask
+2026-05-28 19:43:10 | INFO     | Application closed.
+2026-05-28 19:45:14 | INFO     | ============================================================
+2026-05-28 19:45:14 | INFO     |   LENS CRAFT v2.0  –  Session started
+2026-05-28 19:45:14 | INFO     | ============================================================
+2026-05-28 19:45:14 | INFO     | Launching application...
+2026-05-28 19:45:14 | DEBUG    | ⏱  START  │ App startup (init + mainloop enter)
+2026-05-28 19:45:14 | INFO     | Screen resolution: 1920x1080
+2026-05-28 19:45:14 | INFO     | Window size: 1440x810  at (240,135)
+2026-05-28 19:45:14 | INFO     | Taskbar icon set successfully
+2026-05-28 19:45:14 | INFO     | Font family chosen: 'Silkscreen'
+2026-05-28 19:45:14 | DEBUG    | Screen → splash
+2026-05-28 19:45:14 | INFO     | App initialised – showing splash screen
+2026-05-28 19:45:14 | INFO     | ⏱  DONE   │ App startup (init + mainloop enter)  →  0.3650s
+2026-05-28 19:45:21 | DEBUG    | Screen → process
+2026-05-28 19:45:32 | INFO     | File selected: C:/Users/PC/Downloads/Gemini_Generated_Image_cwxy7acwxy7acwxy.png
+2026-05-28 19:45:32 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-28 19:45:32 | INFO     | Image loaded: 2816x1536, 5099.5 KB
+2026-05-28 19:45:32 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.1066s
+2026-05-28 19:45:32 | DEBUG    | Mode changed to: trans
+2026-05-28 19:45:34 | DEBUG    | Screen → loading
+2026-05-28 19:45:34 | INFO     | ▶ Processing started: mode=trans
+2026-05-28 19:45:34 | INFO     | ─── Processing pipeline: mode=trans, size=2816x1536 ───
+2026-05-28 19:45:34 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=trans)
+2026-05-28 19:45:34 | DEBUG    | ⏱  START  │ GrabCut foreground mask
+2026-05-28 19:46:33 | INFO     | Application closed.
+2026-05-28 22:15:04 | INFO     | ============================================================
+2026-05-28 22:15:04 | INFO     |   LENS CRAFT v2.0  –  Session started
+2026-05-28 22:15:04 | INFO     | ============================================================
+2026-05-28 22:15:04 | INFO     | Launching application...
+2026-05-28 22:15:04 | DEBUG    | ⏱  START  │ App startup (init + mainloop enter)
+2026-05-28 22:15:05 | INFO     | Screen resolution: 1920x1080
+2026-05-28 22:15:05 | INFO     | Window size: 1440x810  at (240,135)
+2026-05-28 22:15:05 | INFO     | Taskbar icon set successfully
+2026-05-28 22:15:05 | INFO     | Font family chosen: 'Silkscreen'
+2026-05-28 22:15:05 | DEBUG    | Screen → splash
+2026-05-28 22:15:05 | INFO     | App initialised – showing splash screen
+2026-05-28 22:15:05 | INFO     | ⏱  DONE   │ App startup (init + mainloop enter)  →  0.9742s
+2026-05-28 22:15:08 | DEBUG    | Screen → process
+2026-05-28 22:15:18 | INFO     | File selected: C:/Users/PC/Downloads/Rexx3ib0zVY-HD.jpg
+2026-05-28 22:15:18 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-28 22:15:18 | INFO     | Image loaded: 1280x720, 89.5 KB
+2026-05-28 22:15:18 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0314s
+2026-05-28 22:15:19 | DEBUG    | Mode changed to: trans
+2026-05-28 22:15:22 | DEBUG    | Screen → loading
+2026-05-28 22:15:22 | INFO     | ▶ Processing started: mode=trans
+2026-05-28 22:15:22 | INFO     | ─── Processing pipeline: mode=trans, size=1280x720 ───
+2026-05-28 22:15:22 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=trans)
+2026-05-28 22:15:22 | DEBUG    | ⏱  START  │ GrabCut foreground mask
+2026-05-28 22:16:22 | INFO     | ⏱  DONE   │ GrabCut foreground mask  →  60.2962s
+2026-05-28 22:16:22 | DEBUG    | ⏱  START  │ Background removal (alpha channel)
+2026-05-28 22:16:22 | INFO     | ⏱  DONE   │ Background removal (alpha channel)  →  0.0017s
+2026-05-28 22:16:22 | INFO     | ⏱  DONE   │ TOTAL pipeline (mode=trans)  →  60.2988s
+2026-05-28 22:16:22 | INFO     | ─── Pipeline complete: 60.2988s total ───
+2026-05-28 22:16:22 | INFO     | ✔ Processing complete: wall-clock 60.3033s
+2026-05-28 22:16:23 | DEBUG    | Screen → result
+2026-05-28 22:16:23 | INFO     | Result images rendered: canvas=615x480
+2026-05-28 22:23:22 | INFO     | Application closed.
+2026-05-28 23:46:27 | INFO     | ============================================================
+2026-05-28 23:46:27 | INFO     |   LENS CRAFT v2.0  –  Session started
+2026-05-28 23:46:27 | INFO     | ============================================================
+2026-05-28 23:46:27 | INFO     | Launching application...
+2026-05-28 23:46:27 | DEBUG    | ⏱  START  │ App startup (init + mainloop enter)
+2026-05-28 23:46:28 | INFO     | Screen resolution: 1920x1080
+2026-05-28 23:46:28 | INFO     | Window size: 1440x810  at (240,135)
+2026-05-28 23:46:28 | INFO     | Taskbar icon set successfully
+2026-05-28 23:46:28 | INFO     | Font family chosen: 'Silkscreen'
+2026-05-28 23:46:28 | DEBUG    | Screen → splash
+2026-05-28 23:46:28 | INFO     | App initialised – showing splash screen
+2026-05-28 23:46:28 | INFO     | ⏱  DONE   │ App startup (init + mainloop enter)  →  0.3716s
+2026-05-28 23:46:32 | DEBUG    | Screen → howto
+2026-05-28 23:46:41 | DEBUG    | Screen → splash
+2026-05-28 23:46:42 | DEBUG    | Screen → howto
+2026-05-28 23:46:43 | DEBUG    | Screen → splash
+2026-05-28 23:46:43 | DEBUG    | Screen → about
+2026-05-28 23:46:44 | DEBUG    | Screen → splash
+2026-05-28 23:46:45 | DEBUG    | Screen → process
+2026-05-28 23:46:54 | INFO     | File selected: C:/Users/PC/Downloads/Rexx3ib0zVY-HD.jpg
+2026-05-28 23:46:54 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-28 23:46:54 | INFO     | Image loaded: 1280x720, 89.5 KB
+2026-05-28 23:46:54 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0193s
+2026-05-28 23:46:55 | DEBUG    | Mode changed to: gray
+2026-05-28 23:46:57 | DEBUG    | Mode changed to: blur
+2026-05-28 23:47:02 | DEBUG    | Screen → loading
+2026-05-28 23:47:02 | INFO     | ▶ Processing started: mode=blur
+2026-05-28 23:47:02 | INFO     | ─── Processing pipeline: mode=blur, size=1280x720 ───
+2026-05-28 23:47:02 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=blur)
+2026-05-28 23:47:02 | DEBUG    | ⏱  START  │ GrabCut foreground mask
+2026-05-28 23:47:46 | INFO     | ⏱  DONE   │ GrabCut foreground mask  →  44.0828s
+2026-05-28 23:47:46 | DEBUG    | ⏱  START  │ OpenCV box blur (21×21)
+2026-05-28 23:47:46 | INFO     | ⏱  DONE   │ OpenCV box blur (21×21)  →  0.0080s
+2026-05-28 23:47:46 | DEBUG    | ⏱  START  │ Multi-threaded blur compositing
+2026-05-28 23:47:46 | DEBUG    |    Using 20 threads for blur compositing
+2026-05-28 23:47:48 | INFO     | ⏱  DONE   │ Multi-threaded blur compositing  →  2.0592s
+2026-05-28 23:47:48 | INFO     | ⏱  DONE   │ TOTAL pipeline (mode=blur)  →  46.1504s
+2026-05-28 23:47:48 | INFO     | ─── Pipeline complete: 46.1504s total ───
+2026-05-28 23:47:48 | INFO     | ✔ Processing complete: wall-clock 46.1518s
+2026-05-28 23:47:48 | DEBUG    | Screen → result
+2026-05-28 23:47:48 | INFO     | Result images rendered: canvas=615x480
+2026-05-28 23:48:13 | INFO     | User pressed RETRY – resetting
+2026-05-28 23:48:13 | DEBUG    | Screen → process
+2026-05-28 23:48:25 | INFO     | File selected: C:/Users/PC/Downloads/Gemini_Generated_Image_7u5j1w7u5j1w7u5j.png
+2026-05-28 23:48:25 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-28 23:48:25 | INFO     | Image loaded: 1088x960, 1336.2 KB
+2026-05-28 23:48:25 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0303s
+2026-05-28 23:48:27 | DEBUG    | Mode changed to: gray
+2026-05-28 23:48:28 | DEBUG    | Mode changed to: trans
+2026-05-28 23:48:28 | DEBUG    | Mode changed to: blur
+2026-05-28 23:48:30 | DEBUG    | Mode changed to: trans
+2026-05-28 23:48:31 | DEBUG    | Mode changed to: gray
+2026-05-28 23:48:32 | DEBUG    | Mode changed to: trans
+2026-05-28 23:48:34 | DEBUG    | Screen → loading
+2026-05-28 23:48:34 | INFO     | ▶ Processing started: mode=trans
+2026-05-28 23:48:34 | INFO     | ─── Processing pipeline: mode=trans, size=1088x960 ───
+2026-05-28 23:48:34 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=trans)
+2026-05-28 23:48:34 | DEBUG    | ⏱  START  │ GrabCut foreground mask
+2026-05-28 23:49:08 | INFO     | ⏱  DONE   │ GrabCut foreground mask  →  34.0986s
+2026-05-28 23:49:08 | DEBUG    | ⏱  START  │ Background removal (alpha channel)
+2026-05-28 23:49:08 | INFO     | ⏱  DONE   │ Background removal (alpha channel)  →  0.0008s
+2026-05-28 23:49:08 | INFO     | ⏱  DONE   │ TOTAL pipeline (mode=trans)  →  34.0998s
+2026-05-28 23:49:08 | INFO     | ─── Pipeline complete: 34.0998s total ───
+2026-05-28 23:49:08 | INFO     | ✔ Processing complete: wall-clock 34.1007s
+2026-05-28 23:49:08 | DEBUG    | Screen → result
+2026-05-28 23:49:08 | INFO     | Result images rendered: canvas=615x480
+2026-05-28 23:49:15 | INFO     | User pressed RETRY – resetting
+2026-05-28 23:49:15 | DEBUG    | Screen → process
+2026-05-28 23:49:17 | DEBUG    | Mode changed to: gray
+2026-05-28 23:49:25 | INFO     | File selected: C:/Users/PC/Downloads/Gemini_Generated_Image_7u5j1w7u5j1w7u5j.png
+2026-05-28 23:49:25 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-28 23:49:25 | INFO     | Image loaded: 1088x960, 1336.2 KB
+2026-05-28 23:49:25 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0290s
+2026-05-28 23:49:26 | DEBUG    | Screen → loading
+2026-05-28 23:49:26 | INFO     | ▶ Processing started: mode=gray
+2026-05-28 23:49:26 | INFO     | ─── Processing pipeline: mode=gray, size=1088x960 ───
+2026-05-28 23:49:26 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=gray)
+2026-05-28 23:49:26 | DEBUG    | ⏱  START  │ GrabCut foreground mask
+2026-05-28 23:50:00 | INFO     | ⏱  DONE   │ GrabCut foreground mask  →  34.0539s
+2026-05-28 23:50:00 | DEBUG    | ⏱  START  │ OpenCV box blur (21×21)
+2026-05-28 23:50:00 | INFO     | ⏱  DONE   │ OpenCV box blur (21×21)  →  0.0019s
+2026-05-28 23:50:00 | DEBUG    | ⏱  START  │ Multi-threaded blur compositing
+2026-05-28 23:50:00 | DEBUG    |    Using 20 threads for blur compositing
+2026-05-28 23:50:02 | INFO     | ⏱  DONE   │ Multi-threaded blur compositing  →  2.3156s
+2026-05-28 23:50:02 | DEBUG    | ⏱  START  │ Grayscale foreground compositing
+2026-05-28 23:50:02 | INFO     | ⏱  DONE   │ Grayscale foreground compositing  →  0.0186s
+2026-05-28 23:50:02 | INFO     | ⏱  DONE   │ TOTAL pipeline (mode=gray)  →  36.3909s
+2026-05-28 23:50:02 | INFO     | ─── Pipeline complete: 36.3909s total ───
+2026-05-28 23:50:02 | INFO     | ✔ Processing complete: wall-clock 36.3926s
+2026-05-28 23:50:03 | DEBUG    | Screen → result
+2026-05-28 23:50:03 | INFO     | Result images rendered: canvas=615x480
+2026-05-28 23:50:14 | INFO     | User pressed RETRY – resetting
+2026-05-28 23:50:14 | DEBUG    | Screen → process
+2026-05-28 23:50:22 | INFO     | File selected: C:/Users/PC/Downloads/WhatsApp Image 2025-11-24 at 21.25.35_0219a571 - Copy.jpg
+2026-05-28 23:50:22 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-28 23:50:22 | INFO     | Image loaded: 651x1156, 45.8 KB
+2026-05-28 23:50:22 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0160s
+2026-05-28 23:50:23 | DEBUG    | Mode changed to: blur
+2026-05-28 23:50:25 | DEBUG    | Screen → loading
+2026-05-28 23:50:25 | INFO     | ▶ Processing started: mode=blur
+2026-05-28 23:50:25 | INFO     | ─── Processing pipeline: mode=blur, size=651x1156 ───
+2026-05-28 23:50:25 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=blur)
+2026-05-28 23:50:25 | DEBUG    | ⏱  START  │ GrabCut foreground mask
+2026-05-28 23:50:32 | INFO     | ⏱  DONE   │ GrabCut foreground mask  →  7.0360s
+2026-05-28 23:50:32 | DEBUG    | ⏱  START  │ OpenCV box blur (21×21)
+2026-05-28 23:50:32 | INFO     | ⏱  DONE   │ OpenCV box blur (21×21)  →  0.0015s
+2026-05-28 23:50:32 | DEBUG    | ⏱  START  │ Multi-threaded blur compositing
+2026-05-28 23:50:32 | DEBUG    |    Using 20 threads for blur compositing
+2026-05-28 23:50:33 | INFO     | ⏱  DONE   │ Multi-threaded blur compositing  →  1.6787s
+2026-05-28 23:50:33 | INFO     | ⏱  DONE   │ TOTAL pipeline (mode=blur)  →  8.7167s
+2026-05-28 23:50:33 | INFO     | ─── Pipeline complete: 8.7167s total ───
+2026-05-28 23:50:33 | INFO     | ✔ Processing complete: wall-clock 8.7176s
+2026-05-28 23:50:34 | DEBUG    | Screen → result
+2026-05-28 23:50:34 | INFO     | Result images rendered: canvas=615x480
+2026-05-28 23:50:40 | INFO     | User pressed RETRY – resetting
+2026-05-28 23:50:40 | DEBUG    | Screen → process
+2026-05-28 23:50:41 | DEBUG    | Mode changed to: trans
+2026-05-28 23:50:46 | INFO     | File selected: C:/Users/PC/Downloads/WhatsApp Image 2025-11-24 at 21.25.35_0219a571 - Copy.jpg
+2026-05-28 23:50:46 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-28 23:50:46 | INFO     | Image loaded: 651x1156, 45.8 KB
+2026-05-28 23:50:46 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0125s
+2026-05-28 23:51:01 | DEBUG    | Screen → loading
+2026-05-28 23:51:01 | INFO     | ▶ Processing started: mode=trans
+2026-05-28 23:51:01 | INFO     | ─── Processing pipeline: mode=trans, size=651x1156 ───
+2026-05-28 23:51:01 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=trans)
+2026-05-28 23:51:01 | DEBUG    | ⏱  START  │ GrabCut foreground mask
+2026-05-28 23:51:08 | INFO     | ⏱  DONE   │ GrabCut foreground mask  →  7.0646s
+2026-05-28 23:51:08 | DEBUG    | ⏱  START  │ Background removal (alpha channel)
+2026-05-28 23:51:08 | INFO     | ⏱  DONE   │ Background removal (alpha channel)  →  0.0007s
+2026-05-28 23:51:08 | INFO     | ⏱  DONE   │ TOTAL pipeline (mode=trans)  →  7.0656s
+2026-05-28 23:51:08 | INFO     | ─── Pipeline complete: 7.0656s total ───
+2026-05-28 23:51:08 | INFO     | ✔ Processing complete: wall-clock 7.0672s
+2026-05-28 23:51:09 | DEBUG    | Screen → result
+2026-05-28 23:51:09 | INFO     | Result images rendered: canvas=615x480
+2026-05-28 23:51:23 | INFO     | Application closed.
+2026-05-28 23:52:28 | INFO     | ============================================================
+2026-05-28 23:52:28 | INFO     |   LENS CRAFT v2.0  –  Session started
+2026-05-28 23:52:28 | INFO     | ============================================================
+2026-05-28 23:52:28 | INFO     | Launching application...
+2026-05-28 23:52:28 | DEBUG    | ⏱  START  │ App startup (init + mainloop enter)
+2026-05-28 23:52:28 | INFO     | Screen resolution: 1920x1080
+2026-05-28 23:52:28 | INFO     | Window size: 1440x810  at (240,135)
+2026-05-28 23:52:28 | INFO     | Taskbar icon set successfully
+2026-05-28 23:52:28 | INFO     | Font family chosen: 'Silkscreen'
+2026-05-28 23:52:28 | DEBUG    | Screen → splash
+2026-05-28 23:52:28 | INFO     | App initialised – showing splash screen
+2026-05-28 23:52:28 | INFO     | ⏱  DONE   │ App startup (init + mainloop enter)  →  0.3397s
+2026-05-28 23:52:36 | DEBUG    | Screen → process
+2026-05-28 23:52:50 | INFO     | File selected: C:/Users/PC/Downloads/final/WhatsApp Image 2026-02-06 at 7.43.07 PM (2).jpeg
+2026-05-28 23:52:50 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-28 23:52:50 | INFO     | Image loaded: 813x1084, 88.0 KB
+2026-05-28 23:52:50 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0159s
+2026-05-28 23:52:51 | DEBUG    | Mode changed to: trans
+2026-05-28 23:52:53 | DEBUG    | Screen → loading
+2026-05-28 23:52:53 | INFO     | ▶ Processing started: mode=trans
+2026-05-28 23:52:53 | INFO     | ─── Processing pipeline: mode=trans, size=813x1084 ───
+2026-05-28 23:52:53 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=trans)
+2026-05-28 23:52:53 | DEBUG    | ⏱  START  │ GrabCut foreground mask
+2026-05-28 23:52:59 | INFO     | ⏱  DONE   │ GrabCut foreground mask  →  5.6397s
+2026-05-28 23:52:59 | DEBUG    | ⏱  START  │ Background removal (alpha channel)
+2026-05-28 23:52:59 | INFO     | ⏱  DONE   │ Background removal (alpha channel)  →  0.0009s
+2026-05-28 23:52:59 | INFO     | ⏱  DONE   │ TOTAL pipeline (mode=trans)  →  5.6410s
+2026-05-28 23:52:59 | INFO     | ─── Pipeline complete: 5.6410s total ───
+2026-05-28 23:52:59 | INFO     | ✔ Processing complete: wall-clock 5.6458s
+2026-05-28 23:52:59 | DEBUG    | Screen → result
+2026-05-28 23:52:59 | INFO     | Result images rendered: canvas=615x480
+2026-05-28 23:53:12 | INFO     | User pressed RETRY – resetting
+2026-05-28 23:53:12 | DEBUG    | Screen → process
+2026-05-28 23:53:16 | INFO     | File selected: C:/Users/PC/Downloads/final/WhatsApp Image 2026-02-06 at 7.43.07 PM.jpeg
+2026-05-28 23:53:16 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-28 23:53:16 | INFO     | Image loaded: 1000x1500, 93.0 KB
+2026-05-28 23:53:16 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0262s
+2026-05-28 23:53:17 | DEBUG    | Mode changed to: blur
+2026-05-28 23:53:18 | DEBUG    | Mode changed to: gray
+2026-05-28 23:53:19 | DEBUG    | Screen → loading
+2026-05-28 23:53:19 | INFO     | ▶ Processing started: mode=gray
+2026-05-28 23:53:19 | INFO     | ─── Processing pipeline: mode=gray, size=1000x1500 ───
+2026-05-28 23:53:19 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=gray)
+2026-05-28 23:53:19 | DEBUG    | ⏱  START  │ GrabCut foreground mask
+2026-05-28 23:54:22 | INFO     | ⏱  DONE   │ GrabCut foreground mask  →  63.4419s
+2026-05-28 23:54:22 | DEBUG    | ⏱  START  │ OpenCV box blur (21×21)
+2026-05-28 23:54:22 | INFO     | ⏱  DONE   │ OpenCV box blur (21×21)  →  0.0052s
+2026-05-28 23:54:22 | DEBUG    | ⏱  START  │ Multi-threaded blur compositing
+2026-05-28 23:54:22 | DEBUG    |    Using 20 threads for blur compositing
+2026-05-28 23:54:32 | INFO     | ⏱  DONE   │ Multi-threaded blur compositing  →  9.6303s
+2026-05-28 23:54:32 | DEBUG    | ⏱  START  │ Grayscale foreground compositing
+2026-05-28 23:54:32 | INFO     | ⏱  DONE   │ Grayscale foreground compositing  →  0.0378s
+2026-05-28 23:54:32 | INFO     | ⏱  DONE   │ TOTAL pipeline (mode=gray)  →  73.1174s
+2026-05-28 23:54:32 | INFO     | ─── Pipeline complete: 73.1174s total ───
+2026-05-28 23:54:32 | INFO     | ✔ Processing complete: wall-clock 73.1190s
+2026-05-28 23:54:32 | DEBUG    | Screen → result
+2026-05-28 23:54:32 | INFO     | Result images rendered: canvas=615x480
+2026-05-28 23:54:59 | INFO     | User pressed RETRY – resetting
+2026-05-28 23:54:59 | DEBUG    | Screen → process
+2026-05-28 23:55:00 | DEBUG    | Mode changed to: blur
+2026-05-28 23:55:05 | INFO     | File selected: C:/Users/PC/Downloads/final/Gemini_Generated_Image_ttgyxnttgyxnttgy.png
+2026-05-28 23:55:05 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-28 23:55:05 | INFO     | Image loaded: 1453x1938, 3555.4 KB
+2026-05-28 23:55:05 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0592s
+2026-05-28 23:55:08 | DEBUG    | Screen → loading
+2026-05-28 23:55:08 | INFO     | ▶ Processing started: mode=blur
+2026-05-28 23:55:08 | INFO     | ─── Processing pipeline: mode=blur, size=1453x1938 ───
+2026-05-28 23:55:08 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=blur)
+2026-05-28 23:55:08 | DEBUG    | ⏱  START  │ GrabCut foreground mask
+2026-05-28 23:55:58 | INFO     | ⏱  DONE   │ GrabCut foreground mask  →  49.8344s
+2026-05-28 23:55:58 | DEBUG    | ⏱  START  │ OpenCV box blur (21×21)
+2026-05-28 23:55:58 | INFO     | ⏱  DONE   │ OpenCV box blur (21×21)  →  0.0082s
+2026-05-28 23:55:58 | DEBUG    | ⏱  START  │ Multi-threaded blur compositing
+2026-05-28 23:55:58 | DEBUG    |    Using 20 threads for blur compositing
+2026-05-28 23:56:15 | INFO     | ⏱  DONE   │ Multi-threaded blur compositing  →  17.1299s
+2026-05-28 23:56:15 | INFO     | ⏱  DONE   │ TOTAL pipeline (mode=blur)  →  66.9733s
+2026-05-28 23:56:15 | INFO     | ─── Pipeline complete: 66.9733s total ───
+2026-05-28 23:56:15 | INFO     | ✔ Processing complete: wall-clock 66.9754s
+2026-05-28 23:56:15 | DEBUG    | Screen → result
+2026-05-28 23:56:16 | INFO     | Result images rendered: canvas=615x480
+2026-05-28 23:56:52 | INFO     | User pressed RETRY – resetting
+2026-05-28 23:56:52 | DEBUG    | Screen → process
+2026-05-28 23:56:56 | INFO     | File selected: C:/Users/PC/Downloads/final/Gemini_Generated_Image_ttgyxnttgyxnttgy.png
+2026-05-28 23:56:56 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-28 23:56:56 | INFO     | Image loaded: 1453x1938, 3555.4 KB
+2026-05-28 23:56:56 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0571s
+2026-05-28 23:56:56 | DEBUG    | Mode changed to: trans
+2026-05-28 23:56:57 | DEBUG    | Screen → loading
+2026-05-28 23:56:57 | INFO     | ▶ Processing started: mode=trans
+2026-05-28 23:56:57 | INFO     | ─── Processing pipeline: mode=trans, size=1453x1938 ───
+2026-05-28 23:56:57 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=trans)
+2026-05-28 23:56:57 | DEBUG    | ⏱  START  │ GrabCut foreground mask
+2026-05-28 23:57:34 | INFO     | ⏱  DONE   │ GrabCut foreground mask  →  36.6477s
+2026-05-28 23:57:34 | DEBUG    | ⏱  START  │ Background removal (alpha channel)
+2026-05-28 23:57:34 | INFO     | ⏱  DONE   │ Background removal (alpha channel)  →  0.0020s
+2026-05-28 23:57:34 | INFO     | ⏱  DONE   │ TOTAL pipeline (mode=trans)  →  36.6501s
+2026-05-28 23:57:34 | INFO     | ─── Pipeline complete: 36.6501s total ───
+2026-05-28 23:57:34 | INFO     | ✔ Processing complete: wall-clock 36.6513s
+2026-05-28 23:57:34 | DEBUG    | Screen → result
+2026-05-28 23:57:34 | INFO     | Result images rendered: canvas=615x480
+2026-05-28 23:59:35 | INFO     | ============================================================
+2026-05-28 23:59:35 | INFO     |   LENS CRAFT v2.0  –  Session started
+2026-05-28 23:59:35 | INFO     | ============================================================
+2026-05-28 23:59:35 | INFO     | Launching application...
+2026-05-28 23:59:35 | DEBUG    | ⏱  START  │ App startup (init + mainloop enter)
+2026-05-28 23:59:35 | INFO     | Screen resolution: 1920x1080
+2026-05-28 23:59:35 | INFO     | Window size: 1440x810  at (240,135)
+2026-05-28 23:59:35 | INFO     | Taskbar icon set successfully
+2026-05-28 23:59:35 | INFO     | Font family chosen: 'Silkscreen'
+2026-05-28 23:59:35 | DEBUG    | Screen → splash
+2026-05-28 23:59:35 | INFO     | App initialised – showing splash screen
+2026-05-28 23:59:35 | INFO     | ⏱  DONE   │ App startup (init + mainloop enter)  →  0.3571s
+2026-05-28 23:59:39 | DEBUG    | Screen → process
+2026-05-28 23:59:42 | INFO     | File selected: C:/Users/PC/Downloads/final/Gemini_Generated_Image_ttgyxnttgyxnttgy.png
+2026-05-28 23:59:42 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-28 23:59:42 | INFO     | Image loaded: 1453x1938, 3555.4 KB
+2026-05-28 23:59:43 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0614s
+2026-05-28 23:59:43 | DEBUG    | Mode changed to: trans
+2026-05-28 23:59:44 | DEBUG    | Screen → loading
+2026-05-28 23:59:44 | INFO     | ▶ Processing started: mode=trans
+2026-05-28 23:59:44 | INFO     | ─── Processing pipeline: mode=trans, size=1453x1938 ───
+2026-05-28 23:59:44 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=trans)
+2026-05-28 23:59:44 | DEBUG    | ⏱  START  │ GrabCut foreground mask
+2026-05-28 23:59:50 | INFO     | ⏱  DONE   │ GrabCut foreground mask  →  6.5681s
+2026-05-28 23:59:50 | DEBUG    | ⏱  START  │ Background removal (alpha channel)
+2026-05-28 23:59:50 | INFO     | ⏱  DONE   │ Background removal (alpha channel)  →  0.0021s
+2026-05-28 23:59:50 | INFO     | ⏱  DONE   │ TOTAL pipeline (mode=trans)  →  6.5707s
+2026-05-28 23:59:50 | INFO     | ─── Pipeline complete: 6.5707s total ───
+2026-05-28 23:59:50 | INFO     | ✔ Processing complete: wall-clock 6.5718s
+2026-05-28 23:59:51 | DEBUG    | Screen → result
+2026-05-28 23:59:51 | INFO     | Result images rendered: canvas=615x480
+2026-05-28 23:59:57 | INFO     | User pressed RETRY – resetting
+2026-05-28 23:59:57 | DEBUG    | Screen → process
+2026-05-29 00:00:07 | INFO     | File selected: C:/Users/PC/Downloads/final/WhatsApp Image 2026-02-06 at 7.43.07 PM.jpeg
+2026-05-29 00:00:07 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-29 00:00:07 | INFO     | Image loaded: 1000x1500, 93.0 KB
+2026-05-29 00:00:07 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0229s
+2026-05-29 00:00:08 | DEBUG    | Screen → loading
+2026-05-29 00:00:08 | INFO     | ▶ Processing started: mode=trans
+2026-05-29 00:00:08 | INFO     | ─── Processing pipeline: mode=trans, size=1000x1500 ───
+2026-05-29 00:00:08 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=trans)
+2026-05-29 00:00:08 | DEBUG    | ⏱  START  │ GrabCut foreground mask
+2026-05-29 00:00:11 | INFO     | ⏱  DONE   │ GrabCut foreground mask  →  3.5450s
+2026-05-29 00:00:11 | DEBUG    | ⏱  START  │ Background removal (alpha channel)
+2026-05-29 00:00:11 | INFO     | ⏱  DONE   │ Background removal (alpha channel)  →  0.0013s
+2026-05-29 00:00:11 | INFO     | ⏱  DONE   │ TOTAL pipeline (mode=trans)  →  3.5467s
+2026-05-29 00:00:11 | INFO     | ─── Pipeline complete: 3.5467s total ───
+2026-05-29 00:00:11 | INFO     | ✔ Processing complete: wall-clock 3.5485s
+2026-05-29 00:00:11 | DEBUG    | Screen → result
+2026-05-29 00:00:12 | INFO     | Result images rendered: canvas=615x480
+2026-05-29 00:00:15 | INFO     | User pressed RETRY – resetting
+2026-05-29 00:00:15 | DEBUG    | Screen → process
+2026-05-29 00:00:18 | INFO     | File selected: C:/Users/PC/Downloads/final/Gemini_Generated_Image_kycnk3kycnk3kycn.png
+2026-05-29 00:00:18 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-29 00:00:18 | INFO     | Image loaded: 1696x2528, 7476.4 KB
+2026-05-29 00:00:18 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0876s
+2026-05-29 00:00:19 | DEBUG    | Screen → loading
+2026-05-29 00:00:19 | INFO     | ▶ Processing started: mode=trans
+2026-05-29 00:00:19 | INFO     | ─── Processing pipeline: mode=trans, size=1696x2528 ───
+2026-05-29 00:00:19 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=trans)
+2026-05-29 00:00:19 | DEBUG    | ⏱  START  │ GrabCut foreground mask
+2026-05-29 00:00:41 | INFO     | ⏱  DONE   │ GrabCut foreground mask  →  21.7541s
+2026-05-29 00:00:41 | DEBUG    | ⏱  START  │ Background removal (alpha channel)
+2026-05-29 00:00:41 | INFO     | ⏱  DONE   │ Background removal (alpha channel)  →  0.0029s
+2026-05-29 00:00:41 | INFO     | ⏱  DONE   │ TOTAL pipeline (mode=trans)  →  21.7575s
+2026-05-29 00:00:41 | INFO     | ─── Pipeline complete: 21.7575s total ───
+2026-05-29 00:00:41 | INFO     | ✔ Processing complete: wall-clock 21.7587s
+2026-05-29 00:00:41 | DEBUG    | Screen → result
+2026-05-29 00:00:41 | INFO     | Result images rendered: canvas=615x480
+2026-05-29 00:00:45 | INFO     | User pressed RETRY – resetting
+2026-05-29 00:00:45 | DEBUG    | Screen → process
+2026-05-29 00:00:50 | INFO     | File selected: C:/Users/PC/Downloads/final/Gemini_Generated_Image_kycnk3kycnk3kycn.png
+2026-05-29 00:00:50 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-29 00:00:50 | INFO     | Image loaded: 1696x2528, 7476.4 KB
+2026-05-29 00:00:50 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0838s
+2026-05-29 00:00:50 | DEBUG    | Mode changed to: gray
+2026-05-29 00:00:51 | DEBUG    | Screen → loading
+2026-05-29 00:00:51 | INFO     | ▶ Processing started: mode=gray
+2026-05-29 00:00:51 | INFO     | ─── Processing pipeline: mode=gray, size=1696x2528 ───
+2026-05-29 00:00:51 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=gray)
+2026-05-29 00:00:51 | DEBUG    | ⏱  START  │ GrabCut foreground mask
+2026-05-29 00:01:13 | INFO     | ⏱  DONE   │ GrabCut foreground mask  →  21.7885s
+2026-05-29 00:01:13 | DEBUG    | ⏱  START  │ OpenCV box blur (21×21)
+2026-05-29 00:01:13 | INFO     | ⏱  DONE   │ OpenCV box blur (21×21)  →  0.0065s
+2026-05-29 00:01:13 | DEBUG    | ⏱  START  │ Multi-threaded blur compositing
+2026-05-29 00:01:13 | DEBUG    |    Using 20 threads for blur compositing
+2026-05-29 00:01:23 | INFO     | ⏱  DONE   │ Multi-threaded blur compositing  →  10.2967s
+2026-05-29 00:01:23 | DEBUG    | ⏱  START  │ Grayscale foreground compositing
+2026-05-29 00:01:23 | INFO     | ⏱  DONE   │ Grayscale foreground compositing  →  0.0472s
+2026-05-29 00:01:23 | INFO     | ⏱  DONE   │ TOTAL pipeline (mode=gray)  →  32.1404s
+2026-05-29 00:01:23 | INFO     | ─── Pipeline complete: 32.1404s total ───
+2026-05-29 00:01:23 | INFO     | ✔ Processing complete: wall-clock 32.1419s
+2026-05-29 00:01:24 | DEBUG    | Screen → result
+2026-05-29 00:01:24 | INFO     | Result images rendered: canvas=615x480
+2026-05-29 00:01:41 | INFO     | User pressed RETRY – resetting
+2026-05-29 00:01:41 | DEBUG    | Screen → process
+2026-05-29 00:01:46 | INFO     | File selected: C:/Users/PC/Downloads/final/Gemini_Generated_Image_6nhk4a6nhk4a6nhk.png
+2026-05-29 00:01:46 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-29 00:01:46 | INFO     | Image loaded: 1792x2400, 7441.7 KB
+2026-05-29 00:01:46 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0857s
+2026-05-29 00:01:47 | DEBUG    | Mode changed to: trans
+2026-05-29 00:01:48 | DEBUG    | Screen → loading
+2026-05-29 00:01:48 | INFO     | ▶ Processing started: mode=trans
+2026-05-29 00:01:48 | INFO     | ─── Processing pipeline: mode=trans, size=1792x2400 ───
+2026-05-29 00:01:48 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=trans)
+2026-05-29 00:01:48 | DEBUG    | ⏱  START  │ GrabCut foreground mask
+2026-05-29 00:01:59 | INFO     | ⏱  DONE   │ GrabCut foreground mask  →  11.1479s
+2026-05-29 00:01:59 | DEBUG    | ⏱  START  │ Background removal (alpha channel)
+2026-05-29 00:01:59 | INFO     | ⏱  DONE   │ Background removal (alpha channel)  →  0.0031s
+2026-05-29 00:01:59 | INFO     | ⏱  DONE   │ TOTAL pipeline (mode=trans)  →  11.1517s
+2026-05-29 00:01:59 | INFO     | ─── Pipeline complete: 11.1517s total ───
+2026-05-29 00:01:59 | INFO     | ✔ Processing complete: wall-clock 11.1531s
+2026-05-29 00:01:59 | DEBUG    | Screen → result
+2026-05-29 00:01:59 | INFO     | Result images rendered: canvas=615x480
+2026-05-29 00:02:08 | INFO     | User pressed RETRY – resetting
+2026-05-29 00:02:08 | DEBUG    | Screen → process
+2026-05-29 00:02:11 | INFO     | File selected: C:/Users/PC/Downloads/final/WhatsApp Image 2026-02-06 at 7.43.07 PM (2).jpeg
+2026-05-29 00:02:11 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-29 00:02:11 | INFO     | Image loaded: 813x1084, 88.0 KB
+2026-05-29 00:02:11 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0130s
+2026-05-29 00:02:12 | DEBUG    | Screen → loading
+2026-05-29 00:02:12 | INFO     | ▶ Processing started: mode=trans
+2026-05-29 00:02:12 | INFO     | ─── Processing pipeline: mode=trans, size=813x1084 ───
+2026-05-29 00:02:12 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=trans)
+2026-05-29 00:02:12 | DEBUG    | ⏱  START  │ GrabCut foreground mask
+2026-05-29 00:02:14 | INFO     | ⏱  DONE   │ GrabCut foreground mask  →  2.2851s
+2026-05-29 00:02:14 | DEBUG    | ⏱  START  │ Background removal (alpha channel)
+2026-05-29 00:02:14 | INFO     | ⏱  DONE   │ Background removal (alpha channel)  →  0.0009s
+2026-05-29 00:02:14 | INFO     | ⏱  DONE   │ TOTAL pipeline (mode=trans)  →  2.2863s
+2026-05-29 00:02:14 | INFO     | ─── Pipeline complete: 2.2863s total ───
+2026-05-29 00:02:14 | INFO     | ✔ Processing complete: wall-clock 2.2873s
+2026-05-29 00:02:15 | DEBUG    | Screen → result
+2026-05-29 00:02:15 | INFO     | Result images rendered: canvas=615x480
+2026-05-29 00:02:17 | INFO     | User pressed RETRY – resetting
+2026-05-29 00:02:17 | DEBUG    | Screen → process
+2026-05-29 00:02:22 | INFO     | File selected: C:/Users/PC/Downloads/final/Gemini_Generated_Image_xzfucqxzfucqxzfu.png
+2026-05-29 00:02:22 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-29 00:02:22 | INFO     | Image loaded: 1792x2400, 7101.3 KB
+2026-05-29 00:02:22 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0843s
+2026-05-29 00:02:23 | DEBUG    | Screen → loading
+2026-05-29 00:02:23 | INFO     | ▶ Processing started: mode=trans
+2026-05-29 00:02:23 | INFO     | ─── Processing pipeline: mode=trans, size=1792x2400 ───
+2026-05-29 00:02:23 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=trans)
+2026-05-29 00:02:23 | DEBUG    | ⏱  START  │ GrabCut foreground mask
+2026-05-29 00:02:47 | INFO     | ⏱  DONE   │ GrabCut foreground mask  →  24.2837s
+2026-05-29 00:02:47 | DEBUG    | ⏱  START  │ Background removal (alpha channel)
+2026-05-29 00:02:47 | INFO     | ⏱  DONE   │ Background removal (alpha channel)  →  0.0064s
+2026-05-29 00:02:47 | INFO     | ⏱  DONE   │ TOTAL pipeline (mode=trans)  →  24.2908s
+2026-05-29 00:02:47 | INFO     | ─── Pipeline complete: 24.2908s total ───
+2026-05-29 00:02:47 | INFO     | ✔ Processing complete: wall-clock 24.2930s
+2026-05-29 00:02:48 | DEBUG    | Screen → result
+2026-05-29 00:02:48 | INFO     | Result images rendered: canvas=615x480
+2026-05-29 00:02:49 | INFO     | Application closed.
+2026-05-29 00:02:54 | INFO     | User pressed RETRY – resetting
+2026-05-29 00:02:54 | DEBUG    | Screen → process
+2026-05-29 00:03:08 | INFO     | File selected: C:/Users/PC/Downloads/Gemini_Generated_Image_7u5j1w7u5j1w7u5j.png
+2026-05-29 00:03:08 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-29 00:03:08 | INFO     | Image loaded: 1088x960, 1336.2 KB
+2026-05-29 00:03:08 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0282s
+2026-05-29 00:03:08 | DEBUG    | Screen → loading
+2026-05-29 00:03:08 | INFO     | ▶ Processing started: mode=trans
+2026-05-29 00:03:08 | INFO     | ─── Processing pipeline: mode=trans, size=1088x960 ───
+2026-05-29 00:03:08 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=trans)
+2026-05-29 00:03:08 | DEBUG    | ⏱  START  │ GrabCut foreground mask
+2026-05-29 00:03:45 | INFO     | ⏱  DONE   │ GrabCut foreground mask  →  36.9732s
+2026-05-29 00:03:45 | DEBUG    | ⏱  START  │ Background removal (alpha channel)
+2026-05-29 00:03:45 | INFO     | ⏱  DONE   │ Background removal (alpha channel)  →  0.0017s
+2026-05-29 00:03:45 | INFO     | ⏱  DONE   │ TOTAL pipeline (mode=trans)  →  36.9760s
+2026-05-29 00:03:45 | INFO     | ─── Pipeline complete: 36.9760s total ───
+2026-05-29 00:03:45 | INFO     | ✔ Processing complete: wall-clock 36.9974s
+2026-05-29 00:03:46 | DEBUG    | Screen → result
+2026-05-29 00:03:46 | INFO     | Result images rendered: canvas=615x480
+2026-05-29 00:04:06 | INFO     | User pressed RETRY – resetting
+2026-05-29 00:04:06 | DEBUG    | Screen → process
+2026-05-29 00:04:22 | INFO     | File selected: C:/Users/PC/Downloads/pngtree-3d-grilled-chicken-png-image_14282910.png
+2026-05-29 00:04:22 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-29 00:04:22 | INFO     | Image loaded: 640x640, 285.5 KB
+2026-05-29 00:04:22 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0161s
+2026-05-29 00:04:23 | DEBUG    | Screen → loading
+2026-05-29 00:04:23 | INFO     | ▶ Processing started: mode=trans
+2026-05-29 00:04:23 | INFO     | ─── Processing pipeline: mode=trans, size=640x640 ───
+2026-05-29 00:04:23 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=trans)
+2026-05-29 00:04:23 | DEBUG    | ⏱  START  │ GrabCut foreground mask
+2026-05-29 00:04:24 | INFO     | ⏱  DONE   │ GrabCut foreground mask  →  0.5995s
+2026-05-29 00:04:24 | DEBUG    | ⏱  START  │ Background removal (alpha channel)
+2026-05-29 00:04:24 | INFO     | ⏱  DONE   │ Background removal (alpha channel)  →  0.0003s
+2026-05-29 00:04:24 | INFO     | ⏱  DONE   │ TOTAL pipeline (mode=trans)  →  0.6000s
+2026-05-29 00:04:24 | INFO     | ─── Pipeline complete: 0.6000s total ───
+2026-05-29 00:04:24 | INFO     | ✔ Processing complete: wall-clock 0.6007s
+2026-05-29 00:04:24 | DEBUG    | Screen → result
+2026-05-29 00:04:25 | INFO     | Result images rendered: canvas=615x480
+2026-05-29 00:04:43 | INFO     | Application closed.
+2026-05-29 00:08:08 | INFO     | ============================================================
+2026-05-29 00:08:08 | INFO     |   LENS CRAFT v2.0  –  Session started
+2026-05-29 00:08:08 | INFO     | ============================================================
+2026-05-29 00:08:08 | INFO     | Launching application...
+2026-05-29 00:08:08 | DEBUG    | ⏱  START  │ App startup (init + mainloop enter)
+2026-05-29 00:08:08 | INFO     | Screen resolution: 1920x1080
+2026-05-29 00:08:08 | INFO     | Window size: 1440x810  at (240,135)
+2026-05-29 00:08:08 | INFO     | Taskbar icon set successfully
+2026-05-29 00:08:08 | INFO     | Font family chosen: 'Silkscreen'
+2026-05-29 00:08:08 | DEBUG    | Screen → splash
+2026-05-29 00:08:08 | INFO     | App initialised – showing splash screen
+2026-05-29 00:08:08 | INFO     | ⏱  DONE   │ App startup (init + mainloop enter)  →  0.3340s
+2026-05-29 00:08:10 | DEBUG    | Screen → process
+2026-05-29 00:08:29 | INFO     | File selected: C:/Users/PC/Downloads/Gemini_Generated_Image_7u5j1w7u5j1w7u5j.png
+2026-05-29 00:08:29 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-29 00:08:29 | INFO     | Image loaded: 1088x960, 1336.2 KB
+2026-05-29 00:08:29 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0312s
+2026-05-29 00:08:30 | DEBUG    | Mode changed to: trans
+2026-05-29 00:08:30 | DEBUG    | Screen → loading
+2026-05-29 00:08:30 | INFO     | ▶ Processing started: mode=trans
+2026-05-29 00:08:30 | INFO     | ─── Processing pipeline: mode=trans, size=1088x960 ───
+2026-05-29 00:08:30 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=trans)
+2026-05-29 00:08:30 | DEBUG    | ⏱  START  │ Rembg AI foreground mask
+2026-05-29 00:08:32 | INFO     | Running U2Net AI segmentation (may download weights on first run)...
+2026-05-29 00:09:26 | INFO     | ⏱  DONE   │ Rembg AI foreground mask  →  55.3341s
+2026-05-29 00:09:26 | DEBUG    | ⏱  START  │ Background removal (alpha channel)
+2026-05-29 00:09:26 | INFO     | ⏱  DONE   │ Background removal (alpha channel)  →  0.0009s
+2026-05-29 00:09:26 | INFO     | ⏱  DONE   │ TOTAL pipeline (mode=trans)  →  55.3353s
+2026-05-29 00:09:26 | INFO     | ─── Pipeline complete: 55.3353s total ───
+2026-05-29 00:09:26 | INFO     | ✔ Processing complete: wall-clock 55.3360s
+2026-05-29 00:09:26 | DEBUG    | Screen → result
+2026-05-29 00:09:26 | INFO     | Result images rendered: canvas=615x480
+2026-05-29 00:10:05 | INFO     | User pressed RETRY – resetting
+2026-05-29 00:10:05 | DEBUG    | Screen → process
+2026-05-29 00:10:12 | INFO     | File selected: C:/Users/PC/Downloads/PXL_20260430_134710171.PORTRAIT.jpg.jpeg
+2026-05-29 00:10:12 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-29 00:10:12 | INFO     | Image loaded: 3072x4080, 4357.6 KB
+2026-05-29 00:10:12 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0806s
+2026-05-29 00:10:13 | DEBUG    | Screen → loading
+2026-05-29 00:10:13 | INFO     | ▶ Processing started: mode=trans
+2026-05-29 00:10:13 | INFO     | ─── Processing pipeline: mode=trans, size=3072x4080 ───
+2026-05-29 00:10:13 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=trans)
+2026-05-29 00:10:13 | DEBUG    | ⏱  START  │ Rembg AI foreground mask
+2026-05-29 00:10:13 | INFO     | Running U2Net AI segmentation (may download weights on first run)...
+2026-05-29 00:10:15 | INFO     | ⏱  DONE   │ Rembg AI foreground mask  →  1.1933s
+2026-05-29 00:10:15 | DEBUG    | ⏱  START  │ Background removal (alpha channel)
+2026-05-29 00:10:15 | INFO     | ⏱  DONE   │ Background removal (alpha channel)  →  0.0122s
+2026-05-29 00:10:15 | INFO     | ⏱  DONE   │ TOTAL pipeline (mode=trans)  →  1.2139s
+2026-05-29 00:10:15 | INFO     | ─── Pipeline complete: 1.2139s total ───
+2026-05-29 00:10:15 | INFO     | ✔ Processing complete: wall-clock 1.2161s
+2026-05-29 00:10:15 | DEBUG    | Screen → result
+2026-05-29 00:10:15 | INFO     | Result images rendered: canvas=615x480
+2026-05-29 00:12:05 | INFO     | User pressed RETRY – resetting
+2026-05-29 00:12:05 | DEBUG    | Screen → process
+2026-05-29 00:12:10 | INFO     | File selected: C:/Users/PC/Downloads/PXL_20260430_134710171.PORTRAIT.jpg.jpeg
+2026-05-29 00:12:10 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-29 00:12:10 | INFO     | Image loaded: 3072x4080, 4357.6 KB
+2026-05-29 00:12:10 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0728s
+2026-05-29 00:12:10 | DEBUG    | Mode changed to: blur
+2026-05-29 00:12:11 | DEBUG    | Screen → loading
+2026-05-29 00:12:11 | INFO     | ▶ Processing started: mode=blur
+2026-05-29 00:12:11 | INFO     | ─── Processing pipeline: mode=blur, size=3072x4080 ───
+2026-05-29 00:12:11 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=blur)
+2026-05-29 00:12:11 | DEBUG    | ⏱  START  │ Rembg AI foreground mask
+2026-05-29 00:12:11 | INFO     | Running U2Net AI segmentation (may download weights on first run)...
+2026-05-29 00:12:12 | INFO     | ⏱  DONE   │ Rembg AI foreground mask  →  1.0531s
+2026-05-29 00:12:12 | DEBUG    | ⏱  START  │ OpenCV box blur (21×21)
+2026-05-29 00:12:12 | INFO     | ⏱  DONE   │ OpenCV box blur (21×21)  →  0.0205s
+2026-05-29 00:12:12 | DEBUG    | ⏱  START  │ Multi-threaded blur compositing
+2026-05-29 00:12:12 | DEBUG    |    Using 20 threads for blur compositing
+2026-05-29 00:12:16 | INFO     | ⏱  DONE   │ Multi-threaded blur compositing  →  4.0170s
+2026-05-29 00:12:16 | INFO     | ⏱  DONE   │ TOTAL pipeline (mode=blur)  →  5.0988s
+2026-05-29 00:12:16 | INFO     | ─── Pipeline complete: 5.0988s total ───
+2026-05-29 00:12:16 | INFO     | ✔ Processing complete: wall-clock 5.1027s
+2026-05-29 00:12:17 | DEBUG    | Screen → result
+2026-05-29 00:12:17 | INFO     | Result images rendered: canvas=615x480
+2026-05-29 00:14:34 | INFO     | User pressed RETRY – resetting
+2026-05-29 00:14:34 | DEBUG    | Screen → process
+2026-05-29 00:14:42 | INFO     | File selected: C:/Users/PC/Downloads/PXL_20260430_134710171.PORTRAIT.jpg.jpeg
+2026-05-29 00:14:42 | DEBUG    | ⏱  START  │ Image load (cv2.imread + PIL convert)
+2026-05-29 00:14:42 | INFO     | Image loaded: 3072x4080, 4357.6 KB
+2026-05-29 00:14:42 | INFO     | ⏱  DONE   │ Image load (cv2.imread + PIL convert)  →  0.0758s
+2026-05-29 00:14:43 | DEBUG    | Mode changed to: gray
+2026-05-29 00:14:45 | DEBUG    | Screen → loading
+2026-05-29 00:14:45 | INFO     | ▶ Processing started: mode=gray
+2026-05-29 00:14:45 | INFO     | ─── Processing pipeline: mode=gray, size=3072x4080 ───
+2026-05-29 00:14:45 | DEBUG    | ⏱  START  │ TOTAL pipeline (mode=gray)
+2026-05-29 00:14:45 | DEBUG    | ⏱  START  │ Rembg AI foreground mask
+2026-05-29 00:14:45 | INFO     | Running U2Net AI segmentation (may download weights on first run)...
+2026-05-29 00:14:46 | INFO     | ⏱  DONE   │ Rembg AI foreground mask  →  1.0546s
+2026-05-29 00:14:46 | DEBUG    | ⏱  START  │ OpenCV box blur (21×21)
+2026-05-29 00:14:46 | INFO     | ⏱  DONE   │ OpenCV box blur (21×21)  →  0.0208s
+2026-05-29 00:14:46 | DEBUG    | ⏱  START  │ Multi-threaded blur compositing
+2026-05-29 00:14:46 | DEBUG    |    Using 20 threads for blur compositing
+2026-05-29 00:14:50 | INFO     | ⏱  DONE   │ Multi-threaded blur compositing  →  4.0307s
+2026-05-29 00:14:50 | DEBUG    | ⏱  START  │ Grayscale foreground compositing
+2026-05-29 00:14:50 | INFO     | ⏱  DONE   │ Grayscale foreground compositing  →  0.1431s
+2026-05-29 00:14:50 | INFO     | ⏱  DONE   │ TOTAL pipeline (mode=gray)  →  5.2584s
+2026-05-29 00:14:50 | INFO     | ─── Pipeline complete: 5.2584s total ───
+2026-05-29 00:14:50 | INFO     | ✔ Processing complete: wall-clock 5.2626s
+2026-05-29 00:14:50 | DEBUG    | Screen → result
+2026-05-29 00:14:50 | INFO     | Result images rendered: canvas=615x480
+2026-05-29 00:15:58 | INFO     | Application closed.
